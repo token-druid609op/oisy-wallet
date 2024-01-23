@@ -21,7 +21,7 @@
 	};
 </script>
 
-<button class="flex-1 hero" on:click={onClick} {disabled} class:opacity-50={disabled}>
+<button class="hero" on:click={onClick} {disabled} class:opacity-50={disabled}>
 	<IconSend size="28" />
 	<span>Send</span></button
 >
