@@ -50,7 +50,7 @@
 	>
 		<svelte:fragment slot="title">Bitcoin Address</svelte:fragment>
 		<svelte:fragment slot="text"
-			>"Transfer Bitcoin on the BTC network to this address to receive ckBTC. {#if nonNullish(kytFee)}<span
+			>Transfer Bitcoin on the BTC network to this address to receive ckBTC. {#if nonNullish(kytFee)}<span
 					in:fade
 					>Please note that an estimated inter-network fee of {formatToken({
 						value: BigNumber.from(kytFee),
