@@ -1,5 +1,6 @@
-import { loadRouteParams, type RouteParams } from '$lib/utils/nav.utils';
-import type { LoadEvent } from '@sveltejs/kit';
-import type { PageLoad } from './$types';
+import { AppPath } from '$lib/constants/routes.constants';
+import { redirect } from '@sveltejs/kit';
 
-export const load: PageLoad = ($event: LoadEvent): RouteParams => loadRouteParams($event);
+export const load = () => {
+	throw redirect(308, AppPath.Tokens); // 308 permanent redirect status code
+};
