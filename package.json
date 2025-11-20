@@ -121,7 +121,7 @@
 		"prettier-plugin-motoko": "^0.12.4",
 		"prettier-plugin-organize-imports": "^4.3.0",
 		"prettier-plugin-svelte": "^3.4.0",
-		"prettier-plugin-tailwindcss": "^0.7.0",
+		"prettier-plugin-tailwindcss": "^0.7.1",
 		"sass": "^1.93.2",
 		"svelte": "^5.41.0",
 		"svelte-check": "^4.3.3",
